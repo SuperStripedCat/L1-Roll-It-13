@@ -19,7 +19,15 @@ def yes_no(question):
 
 
 def instructions():
-    print("Instructions go here")
+    """prints instruction"""
+
+    print("""
+*** Instruction ***
+
+Roll the dice and try to win!
+""")
+
+
 
 # Main routine
 
@@ -29,3 +37,6 @@ want_instructions = yes_no("Do you want to see the instruction? ")
 # Display the instructions if requested...
 if want_instructions == "yes":
     instructions()
+
+print()
+print("program continues")
